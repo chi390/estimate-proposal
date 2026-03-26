@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お見積書 v2 | アメブロ投稿代行サービス</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ffb7b2; /* 優しいピンク */
+            --secondary-color: #ffeadb; /* 柔らかなベージュ */
+            --accent-color: #b2e2f2; /* パステルブルー */
+            --text-color: #6d6d6d;
+            --bg-color: #fffafb;
+            --white: #ffffff;
+            --shadow: 0 15px 40px rgba(255, 183, 178, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            line-height: 1.8;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: var(--white);
+            padding: 80px 60px;
+            border-radius: 50px;
+            box-shadow: var(--shadow);
+            border: 2px solid #fff5f5;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe4e1 100%);
+            text-align: center;
+        }
+
+        .hero-inner {
+            padding: 50px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 40px;
+            border: 1px solid #fff;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: #e5989b;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #b5838d;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: #e5989b;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .service-list {
+            background: #fffafa;
+            padding: 40px;
+            border-radius: 30px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .price-box {
+            padding: 50px 30px;
+            border-radius: 40px;
+            text-align: center;
+            background: #fff;
+            border: 2px solid #ffedec;
+            transition: transform 0.3s ease;
+        }
+
+        .price-box.featured {
+            background: #fffcfb;
+            border-color: var(--primary-color);
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 700;
+            margin: 25px 0;
+            color: #d8817a;
+        }
+
+        .price span {
+            font-size: 1.2rem;
+            font-weight: 400;
+        }
+
+        ul {
+            list-style: none;
+            display: inline-block;
+            text-align: left;
+        }
+
+        ul li {
+            margin-bottom: 12px;
+            padding-left: 35px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "🌸";
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+        }
+
+        .calendar {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .calendar div {
+            background: #fff;
+            padding: 15px 5px;
+            border-radius: 15px;
+            border: 1px solid #ffedec;
+            text-align: center;
+            min-height: 90px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .day-label {
+            font-weight: 700;
+            color: #b5838d;
+            background: #fff5f5 !important;
+            min-height: auto !important;
+            padding: 10px !important;
+        }
+
+        .day-num {
+            font-size: 0.8rem;
+            color: #d1d1d1;
+            margin-bottom: 5px;
+        }
+
+        .circle-mark {
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            font-weight: 700;
+            line-height: 0.8;
+            margin-top: 5px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 50px;
+            color: #b5838d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container hero-inner">
+            <h1>アメブロ投稿代行サービス<br>御見積書</h1>
+            <p>～ 心地よい発信と、つながりを大切に ～</p>
+            <p style="font-size: 0.9rem; margin-top: 30px;">発行日: 2026年3月26日</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>サービス内容の詳細</h2>
+            <div class="service-list">
+                <ul>
+                    <li><strong>原稿作成:</strong> ご提供いただくワード原稿を丁寧に反映します</li>
+                    <li><strong>イメージ作り:</strong> ターゲットに響く、優しく上品なトーンで統一</li>
+                    <li><strong>ハッシュタグ:</strong> 全部で7つ。うち3〜4つを毎回プロの視点で更新</li>
+                    <li><strong>写真選定:</strong> 写真AC等の無料素材から、記事にぴったりの一枚を厳選</li>
+                    <li><strong>サムネイル:</strong> 最初の写真をアイキャッチに設定し、視覚的な美しさを保持</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>お選びいただけるプラン</h2>
+            <div class="pricing-grid">
+                <div class="price-box">
+                    <h3 style="color:#e5989b">アメブロプラン</h3>
+                    <div class="price">700<span>円 / 1投稿</span></div>
+                    <ul>
+                        <li>構成・流し込み</li>
+                        <li>画像選定・調整</li>
+                        <li>タグの入れ替え</li>
+                    </ul>
+                </div>
+                <div class="price-box featured">
+                    <h3 style="color:#e5989b">SNS連携プラン</h3>
+                    <div class="price">1,000<span>円 / 1投稿</span></div>
+                    <ul>
+                        <li>アメブロ投稿代行</li>
+                        <li>X(Twitter)への同時拡散</li>
+                        <li>SNSからのアクセスUP</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>投稿スケジュール（週5日サンプル）</h2>
+            <p style="text-align: center; color: #b5838d;">「〇」のついた日が投稿日です</p>
+            
+            <div class="calendar">
+                <div class="day-label" style="color:#e5989b">日</div>
+                <div class="day-label">月</div>
+                <div class="day-label">火</div>
+                <div class="day-label">水</div>
+                <div class="day-label">木</div>
+                <div class="day-label">金</div>
+                <div class="day-label" style="color:#8eb8e5">土</div>
+
+                <!-- Web design preview dates -->
+                <div><span class="day-num">29</span></div>
+                <div><span class="day-num">30</span></div>
+                <div><span class="day-num">31</span></div>
+                <div><span class="day-num">1</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">2</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">3</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">4</span></div>
+
+                <div><span class="day-num">5</span></div>
+                <div><span class="day-num">6</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">7</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">8</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">9</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">10</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">11</span></div>
+
+                <div><span class="day-num">12</span></div>
+                <div><span class="day-num">13</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">14</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">15</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">16</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">17</span><span class="circle-mark">〇</span></div>
+                <div><span class="day-num">18</span></div>
+            </div>
+
+            <p style="margin-top: 40px; font-size: 0.9rem; text-align: center; background: #fff5f5; padding: 20px; border-radius: 20px;">
+                ※将来的に週3回などへの頻度変更も柔軟に対応いたします。
+            </p>
+        </div>
+    </section>
+
+    <div class="footer">
+        Calme Creative Support
+    </div>
+
+</body>
+</html>
